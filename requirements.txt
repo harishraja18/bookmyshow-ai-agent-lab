@@ -1,0 +1,21 @@
+# Core Web Server & Backend
+fastapi>=0.110.0
+uvicorn[standard]>=0.28.0
+pydantic>=2.6.0
+python-dotenv>=1.0.0
+requests>=2.31.0
+
+# LangChain Ecosystem (Modern 0.2+)
+langchain>=0.2.0
+langchain-core>=0.2.0
+langchain-community>=0.2.0
+
+# LangGraph (State Graphs & Multi-Agent)
+langgraph>=0.1.0
+
+# LangSmith (Observability & Evals - 100% Free Tier)
+langsmith>=0.1.0
+
+# Free LLM Providers (No Paid API required!)
+langchain-google-genai>=1.0.0    # Free Google Gemini API
+langchain-groq>=0.1.0            # Free ultra-fast Llama-3 on Groq
