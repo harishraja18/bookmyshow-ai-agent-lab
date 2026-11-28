@@ -1,36 +1,28 @@
 # 🎬 ShowPulse: BookMyShow & AI Agent Practice Lab
 
-[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 
-> A hands-on, 100% zero-cost project designed for you to practice and master **LangChain**, **LangGraph**, **LangSmith**, and **DeepAgents** with a real BookMyShow ticketing application.
+> A hands-on, 100% zero-cost local project designed for you to practice and master **LangChain**, **LangGraph**, **LangSmith**, and **DeepAgents** with a real BookMyShow ticketing application.
 
 This repository gives you a complete, working backend and modern UI so that **you can write all your agent logic yourself** without getting bogged down by frontend or database boilerplate.
 
 ---
 
-## 🌐 1-Click 100% Free Cloud Deployment
+## 🚀 One-Command Local Run
 
-You can deploy this entire application live to the web for **$0 / zero cost**:
-
-### Option 1: Deploy to Render (Free Forever)
-1. Fork or push this repository to your GitHub account.
-2. Sign in to [Render.com](https://render.com/) (free, no credit card required).
-3. Click **New +** $\to$ **Web Service** $\to$ connect this repository.
-4. Render automatically reads `render.yaml` with the **Free Plan**!
-5. Click **Create Web Service** — you will get an instant public HTTPS URL (e.g. `https://showpulse-agent.onrender.com`).
-
-### Option 2: Deploy to Hugging Face Spaces (Free CPU 16GB RAM)
-1. Go to [Hugging Face Spaces](https://huggingface.co/spaces) and click **Create new Space**.
-2. Select **Docker** as the Space SDK and choose **Blank**.
-3. Push this repository — it runs automatically via the included `Dockerfile`!
+Run the entire application locally with a single command:
+```bash
+python app.py
+```
+Open your browser at **`http://127.0.0.1:8000`**!
 
 ---
 
 ## 🗂️ Project Structure
 
 ```
+├── app.py                    # ⚡ One-command runner: python app.py
 ├── backend/                  # Real BookMyShow business logic & database
 │   ├── models.py             # Pydantic schemas (Movie, Show, Theater, Seat, Booking)
 │   ├── database.py           # SQLite database with movies, theaters, and seat matrices
@@ -44,20 +36,32 @@ You can deploy this entire application live to the web for **$0 / zero cost**:
 ├── langchain/                # 📘 YOUR LANGCHAIN PRACTICE LAB
 │   ├── README.md             # Tutorial & concepts
 │   ├── tools_adapter.py      # Backend tools decorated with @tool
-│   ├── agent_starter.py      # 🎯 YOUR CANVAS: Write your LangChain agent here!
+│   ├── agent_starter.py      # 🎯 PURE TODO CANVAS: Write your LangChain agent here!
 │   ├── test_agent.py         # Terminal CLI tester (python langchain/test_agent.py)
 │   └── example_solution.py   # Reference solution if you need hints
 │
 ├── langgraph/                # 📊 YOUR LANGGRAPH PRACTICE LAB
 │   ├── README.md             # StateGraph, Nodes, and Conditional Routing tutorial
 │   ├── state.py              # TypedDict AgentState schema
-│   ├── graph_starter.py      # 🎯 YOUR CANVAS: Build your state machine graph here!
+│   ├── graph_starter.py      # 🎯 PURE TODO CANVAS: Build your state machine graph here!
 │   ├── test_graph.py         # Terminal CLI tester with conversation memory
 │   └── example_solution.py   # Reference solution
 │
 ├── langsmith/                # 🔍 YOUR LANGSMITH OBSERVABILITY LAB
 │   ├── README.md             # Free-tier setup guide (zero cost, 5k traces/mo free)
 │   ├── setup_tracer.py       # Connection verifier
+│   └── eval_dataset.py       # Benchmark evaluation dataset with 5 test cases
+│
+├── deepagents/               # 🧠 YOUR DEEPAGENTS (MULTI-AGENT) LAB
+│   ├── README.md             # Supervisor + Specialist architecture guide
+│   ├── deepagent_starter.py  # 🎯 PURE TODO CANVAS: Build Supervisor, Movie Scout & Booking Officer
+│   ├── test_deepagent.py     # Terminal CLI tester
+│   └── example_solution.py   # Reference multi-agent solution
+│
+├── requirements.txt          # Python dependencies
+├── .env.example              # Free LLM & LangSmith configuration template
+└── .gitignore                # Ready for GitHub
+```
 │   └── eval_dataset.py       # Benchmark evaluation dataset with 5 test cases
 │
 ├── deepagents/               # 🧠 YOUR DEEPAGENTS (MULTI-AGENT) LAB

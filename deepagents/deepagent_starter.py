@@ -1,62 +1,38 @@
 """
 =============================================================================
-DEEPAGENTS PRACTICE - MULTI-AGENT STARTER CANVAS
+DEEPAGENTS (MULTI-AGENT) PRACTICE - PURE TODO CANVAS
 =============================================================================
-Practice building a multi-agent system with a Supervisor and Specialists!
 
-Specialists to build:
-1. Movie Scout: Recommends movies and searches catalog
-2. Booking Officer: Handles seat checking and booking
-3. Supervisor: Routes tasks to the right specialist
+TODO LIST:
+1. Group Specialist Tools:
+   - Scout Tools: search_movies, get_movie_details
+   - Booking Tools: find_showtimes, check_seat_availability, book_movie_tickets, cancel_ticket_booking
+
+2. Define Specialist Agent 1: Movie Scout
+   - Specialized prompt for movie discovery, genres, ratings, and recommendations.
+   - Binds scout tools and answers user's movie preference questions.
+
+3. Define Specialist Agent 2: Booking Officer
+   - Specialized prompt for ticketing logistics: showtimes, seat layout checking, and booking tickets.
+   - Binds booking tools and handles reservation execution.
+
+4. Define Supervisor Agent / Router:
+   - Analyzes user_query to determine user intent:
+     * Discovery / Recommendation -> delegate to Movie Scout
+     * Showtimes / Seat booking -> delegate to Booking Officer
+     * Both -> execute sequentially in a pipeline
+
+5. In run_custom_deep_agent(user_query):
+   - Pass user_query to the Supervisor and return the final coordinated response string.
 =============================================================================
 """
-import os
-import sys
-try:
-    from dotenv import load_dotenv
-    load_dotenv()
-except ImportError:
+
+def run_custom_deep_agent(user_query: str) -> str:
+    # Write your DeepAgent multi-agent implementation here following the TODO list above.
     pass
 
-sys.path.append(os.path.dirname(os.path.dirname(__file__)))
-
-from langchain.tools_adapter import (
-    search_movies, get_movie_details,
-    find_showtimes, check_seat_availability, book_movie_tickets, cancel_ticket_booking
-)
-
-# =============================================================================
-# TODO 1: Group Specialist Tools
-# =============================================================================
-SCOUT_TOOLS = [search_movies, get_movie_details]
-BOOKING_TOOLS = [find_showtimes, check_seat_availability, book_movie_tickets, cancel_ticket_booking]
-
-# =============================================================================
-# TODO 2: Define Specialist Prompts & Execution
-# =============================================================================
-def movie_scout_agent(query: str) -> str:
-    """Specialist agent focused only on movie recommendations and descriptions."""
-    raise NotImplementedError("TODO 2A: Implement movie_scout_agent()")
-
-def booking_officer_agent(query: str) -> str:
-    """Specialist agent focused only on showtimes, seats, and ticket reservations."""
-    raise NotImplementedError("TODO 2B: Implement booking_officer_agent()")
-
-# =============================================================================
-# TODO 3: Implement Supervisor Router
-# =============================================================================
-def run_custom_deep_agent(user_query: str) -> str:
-    """
-    Supervisor router:
-    Analyze user query -> decide if it belongs to Movie Scout, Booking Officer, or both!
-    """
-    raise NotImplementedError("TODO 3: Implement supervisor router in run_custom_deep_agent()")
-
 if __name__ == "__main__":
-    print("Testing custom DeepAgent...")
-    try:
-        res = run_custom_deep_agent("Find me an action movie and book 2 seats")
-        print(res)
-    except NotImplementedError as e:
-        print("\nReady for you to build! 👇")
-        print(e)
+    test_query = "Recommend an action movie and check showtimes in Mumbai"
+    print(f"Testing DeepAgent with: '{test_query}'")
+    result = run_custom_deep_agent(test_query)
+    print("Result:", result)
