@@ -1,8 +1,30 @@
 # 🎬 ShowPulse: BookMyShow & AI Agent Practice Lab
 
-> A hands-on, zero-cost project designed for you to practice and master **LangChain**, **LangGraph**, **LangSmith**, and **DeepAgents** with a real BookMyShow ticketing application.
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
+
+> A hands-on, 100% zero-cost project designed for you to practice and master **LangChain**, **LangGraph**, **LangSmith**, and **DeepAgents** with a real BookMyShow ticketing application.
 
 This repository gives you a complete, working backend and modern UI so that **you can write all your agent logic yourself** without getting bogged down by frontend or database boilerplate.
+
+---
+
+## 🌐 1-Click 100% Free Cloud Deployment
+
+You can deploy this entire application live to the web for **$0 / zero cost**:
+
+### Option 1: Deploy to Render (Free Forever)
+1. Fork or push this repository to your GitHub account.
+2. Sign in to [Render.com](https://render.com/) (free, no credit card required).
+3. Click **New +** $\to$ **Web Service** $\to$ connect this repository.
+4. Render automatically reads `render.yaml` with the **Free Plan**!
+5. Click **Create Web Service** — you will get an instant public HTTPS URL (e.g. `https://showpulse-agent.onrender.com`).
+
+### Option 2: Deploy to Hugging Face Spaces (Free CPU 16GB RAM)
+1. Go to [Hugging Face Spaces](https://huggingface.co/spaces) and click **Create new Space**.
+2. Select **Docker** as the Space SDK and choose **Blank**.
+3. Push this repository — it runs automatically via the included `Dockerfile`!
 
 ---
 
