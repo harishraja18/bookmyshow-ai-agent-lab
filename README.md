@@ -9,13 +9,36 @@ This repository gives you a complete, working backend and modern UI so that **yo
 
 ---
 
-## 🚀 One-Command Local Run
+## 🚀 Running Locally (with uv)
 
-Run the entire application locally with a single command:
+All dependencies and virtual environments are isolated inside `.venv/` so your macOS system Python stays completely clean.
+
+### Option A: Direct with uv (Recommended)
 ```bash
+uv run app.py
+```
+
+### Option B: Activate the .venv
+```bash
+source .venv/bin/activate
 python app.py
 ```
-Open your browser at **`http://127.0.0.1:8000`**!
+
+Open your browser at:
+👉 **`http://127.0.0.1:8000`**
+
+---
+
+## 🔑 Environment Configuration (`.env`)
+All configuration and keys stay inside `.env` (which is git-ignored and never committed):
+```bash
+# In your .env file:
+GOOGLE_API_KEY=""        # Free Gemini API key
+GROQ_API_KEY=""          # Free Groq Llama-3 key
+LANGCHAIN_TRACING_V2=true
+LANGCHAIN_API_KEY=""     # Free LangSmith tracing key
+LANGCHAIN_PROJECT="bookmyshow-agent"
+```
 
 ---
 
