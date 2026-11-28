@@ -2,7 +2,7 @@
 FastAPI application serving BookMyShow REST APIs, static frontend, and agent hooks.
 """
 from fastapi import FastAPI, HTTPException
-from fastapi.middleware.cors import CORSMSMiddleware
+from fastapi.middleware.cors import CORSMiddleware
 from fastapi.staticfiles import StaticFiles
 from fastapi.responses import FileResponse
 from pydantic import BaseModel
@@ -21,7 +21,7 @@ app = FastAPI(
 )
 
 app.add_middleware(
-    CORSMSMiddleware,
+    CORSMiddleware,
     allow_origins=["*"],
     allow_credentials=True,
     allow_methods=["*"],
